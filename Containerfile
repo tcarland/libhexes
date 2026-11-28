@@ -1,4 +1,4 @@
-FROM ghcr.io/tcarland/tcanetpp:v1.7.1
+FROM ghcr.io/tcarland/tcanetpp:v1.7.2
 
 ENV TCAMAKE_PROJECT=/opt
 ENV TCAMAKE_HOME=/opt/tcamake
@@ -14,4 +14,3 @@ RUN chown -R tdh:tdh /opt/libhexes && \
     make
 
 USER tdh
-
