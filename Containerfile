@@ -14,4 +14,3 @@ RUN chown -R tdh:tdh /opt/libhexes && \
     make
 
 USER tdh
-
